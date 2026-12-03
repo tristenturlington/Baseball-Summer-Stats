@@ -1,0 +1,7 @@
+name,position_type,summer_team,league,platform,source_url,notes
+Jax Gimenez,hitter,Hyannis Harbor Hawks,Cape,mlb_partner,https://www.capecodleague.com/orleans/stats/hitting/hyannis?playerPool=ALL,pitching URL pattern unverified - confirm before relying on it
+Isaiah Hearn,hitter,Ridgefield Raptors,WCL,prestosports,https://wclstats.com/sports/bsb/2026/players?id=x46rjwm8fbfq28xw,confirmed working URL (found via box score)
+Kahanu Martinez,hitter,West Virginia Black Bears,Draft League,mlb_partner,https://www.mlbdraftleague.com/west-virginia/stats/?playerPool=ALL,confirmed working URL
+Trenton Hertzog,hitter,Marion Berries,WCL,prestosports,https://wclstats.com/sports/bsb/2026/players/trentonhertzogunzu,confirmed working URL
+Chase Frey,pitcher,Orleans Firebirds,Cape,mlb_partner,https://www.capecodleague.com/orleans/stats/pitching/orleans?playerPool=ALL,URL pattern unverified
+Zack Hankins,pitcher,Marion Berries,WCL,prestosports,https://wclstats.com/sports/bsb/2026/players?id=jxv4dpdxje5g2zn9,confirmed working URL (found via box score)
